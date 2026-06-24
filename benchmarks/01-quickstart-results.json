@@ -1,0 +1,36 @@
+{
+  "primary": {
+    "label": "primary (Q4_K_M)",
+    "model_path": "D:\\LAB\\Day20-Track2-ModelServing-Lab\\models\\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "n_threads": 8,
+    "n_ctx": 2048,
+    "n_batch": 512,
+    "n_gpu_layers": 0,
+    "load_ms": 1216.5,
+    "ttft_ms_p50": 356.7,
+    "ttft_ms_p95": 683.0,
+    "tpot_ms_p50": 62.61,
+    "tpot_ms_p95": 165.38,
+    "e2e_ms_p50": 3885.5,
+    "e2e_ms_p95": 9927.8,
+    "e2e_ms_p99": 11408.6,
+    "decode_rate_tok_s": 16.0
+  },
+  "compare": {
+    "label": "compare (Q2_K)",
+    "model_path": "D:\\LAB\\Day20-Track2-ModelServing-Lab\\models\\tinyllama-1.1b-chat-v1.0.Q2_K.gguf",
+    "n_threads": 8,
+    "n_ctx": 2048,
+    "n_batch": 512,
+    "n_gpu_layers": 0,
+    "load_ms": 314.1,
+    "ttft_ms_p50": 650.2,
+    "ttft_ms_p95": 1201.2,
+    "tpot_ms_p50": 69.88,
+    "tpot_ms_p95": 90.69,
+    "e2e_ms_p50": 5092.4,
+    "e2e_ms_p95": 6453.2,
+    "e2e_ms_p99": 6605.9,
+    "decode_rate_tok_s": 14.3
+  }
+}

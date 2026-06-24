@@ -1,0 +1,6 @@
+llamacpp:n_busy_slots_per_decode,llamacpp:n_decode_total,llamacpp:prompt_tokens_total,llamacpp:requests_deferred,llamacpp:requests_processing,llamacpp:tokens_predicted_total,t
+1.0,58.0,47.0,0.0,0.0,58.0,1782322494.9
+1.0,58.0,47.0,0.0,0.0,58.0,1782322499.3
+1.08197,61.0,434.0,30.0,4.0,58.0,1782322540.2
+1.26154,65.0,460.0,39.0,4.0,58.0,1782322545.5
+1.59459,74.0,460.0,45.0,4.0,58.0,1782322550.9
